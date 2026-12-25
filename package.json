@@ -5,39 +5,32 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "next start"
   },
   "dependencies": {
-   "@react-spring/web": "^9.7.5",
+    "@react-spring/web": "^10.0.0",
     "@tabler/icons-react": "^3.31.0",
     "clsx": "^2.1.1",
     "framer-motion": "^12.5.0",
     "gsap": "^3.12.7",
-    "icons-react": "^3.7.1",
     "lucide-react": "^0.482.0",
     "motion": "^12.5.0",
-    "next": "^15.2.2",
+    "next": "16.5.3",
     "ogl": "^1.0.11",
     "primereact": "^10.9.3",
-    "react": "^18.0.0",
-    "react-dom": "^18.0.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "react-github-calendar": "^4.5.6",
-    "react-katex": "^3.0.1",
+    "react-katex": "^3.1.0",
     "react-share": "^5.2.2",
-    "react-spring": "^9.7.5",
     "tailwind-merge": "^3.0.2"
   },
   "devDependencies": {
-    "@tailwindcss/turbopack": "4.3.3",
+    "@tailwindcss/postcss": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "eslint": "^10",
-    "eslint-config-next": "16.5.3",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
-    
   }
 }
-

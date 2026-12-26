@@ -38,13 +38,12 @@ const AboutPage = () => {
                 <div className="relative w-60 h-60 md:w-80 md:h-80">
                   <div className="overflow-hidden rounded-full w-full h-full">
                     <Image
-                      src="/profile.jpg"
-                      alt="Long's profile pic"
-                      layout="fill"
-                      objectFit="cover"
-                      objectPosition="center"
-                      className="rounded-full"
-                    />
+                        src="/profile.jpg"
+                        alt="Long's profile pic"
+                        fill
+                        sizes="(min-width: 768px) 320px, 240px"
+                        className="rounded-full object-cover object-center"
+                        />
                   </div>
                 </div>
               </div>
